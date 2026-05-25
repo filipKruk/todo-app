@@ -41,3 +41,4 @@ while True:
  
     else:
         print("Invalid option. Enter 1, 2 or 3.")
+print("to testowy print")
